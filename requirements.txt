@@ -1,0 +1,5 @@
+numpy
+pandas
+pyarrow
+# only for build_external.py (re-creating external.parquet):
+# requests, lxml, torch, sentence-transformers>=2.7

@@ -1,0 +1,6 @@
+data/
+edgar_cache/
+test.parquet
+qa_report.txt
+__pycache__/
+.venv/
